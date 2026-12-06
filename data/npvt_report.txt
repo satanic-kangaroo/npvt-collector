@@ -590,3 +590,4 @@
 2026-12-05 11:16:24 | found=31 duplicates=3 already_sent=3 batch=10 sent=10 failed=0 discarded=15 pending_retry=0 filtered=0 invalid_channels=4
 2026-12-05 19:35:30 | found=42 duplicates=6 already_sent=3 batch=10 sent=10 failed=0 discarded=23 pending_retry=0 filtered=0 invalid_channels=5
 2026-12-06 01:20:30 | found=27 duplicates=10 already_sent=5 batch=10 sent=10 failed=0 discarded=2 pending_retry=0 filtered=0 invalid_channels=4
+2026-12-06 09:33:43 | found=37 duplicates=16 already_sent=5 batch=10 sent=10 failed=0 discarded=6 pending_retry=0 filtered=0 invalid_channels=4
