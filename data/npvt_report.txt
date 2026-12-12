@@ -602,3 +602,4 @@
 2026-12-10 10:03:40 | found=76 duplicates=31 already_sent=6 batch=10 sent=10 failed=0 discarded=29 pending_retry=0 filtered=0 invalid_channels=4
 2026-12-11 03:58:36 | found=49 duplicates=7 already_sent=0 batch=10 sent=10 failed=0 discarded=32 pending_retry=0 filtered=0 invalid_channels=4
 2026-12-11 21:32:22 | found=48 duplicates=7 already_sent=1 batch=10 sent=10 failed=0 discarded=30 pending_retry=0 filtered=0 invalid_channels=4
+2026-12-12 11:35:27 | found=24 duplicates=1 already_sent=1 batch=10 sent=10 failed=0 discarded=12 pending_retry=0 filtered=0 invalid_channels=4
