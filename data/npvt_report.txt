@@ -609,3 +609,4 @@
 2026-12-15 05:47:02 | found=69 duplicates=21 already_sent=5 batch=10 sent=10 failed=0 discarded=33 pending_retry=0 filtered=0 invalid_channels=5
 2026-12-16 01:40:26 | found=46 duplicates=8 already_sent=0 batch=10 sent=10 failed=0 discarded=28 pending_retry=0 filtered=0 invalid_channels=4
 2026-12-16 13:00:24 | found=17 duplicates=3 already_sent=0 batch=10 sent=10 failed=0 discarded=4 pending_retry=0 filtered=0 invalid_channels=4
+2026-12-16 22:01:03 | found=23 duplicates=5 already_sent=0 batch=10 sent=10 failed=0 discarded=8 pending_retry=0 filtered=0 invalid_channels=4
